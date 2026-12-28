@@ -1,5 +1,5 @@
 ![Xiaoyu Pu · Researcher and open-source developer](assets/river.svg)
 
-I lead **PiezoLCA**, an open-source toolkit for reproducible life cycle assessment.
+**PiezoLCA** helps researchers document and reproduce life cycle assessments.
 
 [Source code](https://github.com/William-Lebert/piezocatalysis-LCA-modeling-skill) · [Web workbench](https://william-lebert.github.io/piezocatalysis-LCA-modeling-skill/)
