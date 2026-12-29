@@ -1,11 +1,11 @@
-![William-Lebert · Researcher and open-source developer](assets/river.svg)
+![William-Lebert · Researcher and Open-Source Developer](assets/river.svg)
 
-### PiezoLCA
+### PiezoLCA · Modeling
 
-Build and document reproducible LCA models for water treatment.<br>
-[Source code](https://github.com/William-Lebert/piezocatalysis-LCA-modeling-skill) · [Web workbench](https://william-lebert.github.io/piezocatalysis-LCA-modeling-skill/)
+Build reproducible life cycle assessment models for catalytic water treatment.<br>
+[GitHub](https://github.com/William-Lebert/piezocatalysis-LCA-modeling-skill) · [Web Workbench](https://william-lebert.github.io/piezocatalysis-LCA-modeling-skill/)
 
-### ActiLCA
+### ActiLCA · Review
 
-Compare scenarios and review process contributions to LCA results offline.<br>
-[Source code](https://github.com/William-Lebert/ActiLCA) · [Project website](https://william-lebert.github.io/ActiLCA/)
+Review environmental impacts, analyze process contributions and compare treatment scenarios.<br>
+[GitHub](https://github.com/William-Lebert/ActiLCA) · [Project Website](https://william-lebert.github.io/ActiLCA/)
